@@ -193,8 +193,8 @@ footer {
   font-size: 0.4em;          /* adjust until the box is as tall as the icons */
   line-height: 1;
   letter-spacing: 0.02em;
-  padding: 0.25em;
-  border: 0.15em solid currentColor;
+  padding: 0.2em;
+  border: 0.1em solid currentColor;
   border-radius: 0.2em;
   color: inherit;
   text-decoration: none;
