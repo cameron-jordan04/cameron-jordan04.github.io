@@ -190,10 +190,10 @@ footer {
 .cv-link {
   display: inline-block;
   font-weight: 1000;
-  font-size: 0.55em;          /* adjust until the box is as tall as the icons */
+  font-size: 0.5em;          /* adjust until the box is as tall as the icons */
   line-height: 1;
   letter-spacing: 0.02em;
-  padding: 0.35em 0.3em;
+  padding: 0.25em 0.2em;
   border: 0.15em solid currentColor;
   border-radius: 0.2em;
   color: inherit;
