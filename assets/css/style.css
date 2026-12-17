@@ -187,6 +187,15 @@ footer {
   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
 
+.cv-link {
+  font-size: 0.85em;     /* adjust until it looks as big as the si icons */
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  color: inherit;        /* matches the icons if they inherit colour */
+  vertical-align: middle;
+}
+
 /* Photography gallery */
 .gallery {
   column-width: 280px;   /* as many columns as fit; photos keep their aspect ratio */

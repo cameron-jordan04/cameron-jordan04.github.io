@@ -12,6 +12,14 @@ title: Home
     <div class="contact-info">
       <p>{{ site.author.email }}</p>
       <div class="social-links">
+        {% if site.author.substack %}
+            <a href="files/{{ site.author.cv }}.pdf" class="cv-link" aria-label="CV (PDF)">CV</a>
+        {% endif %}
+        {% if site.author.substack %}
+            <a href="https://{{ site.author.substack }}.substack.com" target="_blank" aria-label="Substack">
+            <i class="si si-substack"></i>
+            </a>
+        {% endif %}
         {% if site.author.github %}
             <a href="https://github.com/{{ site.author.github }}" target="_blank" aria-label="GitHub">
             <i class="fab fa-github"></i>
@@ -20,11 +28,6 @@ title: Home
         {% if site.author.linkedin %}
             <a href="https://linkedin.com/in/{{ site.author.linkedin }}" target="_blank" aria-label="LinkedIn">
             <i class="fab fa-linkedin"></i>
-            </a>
-        {% endif %}
-        {% if site.author.substack %}
-            <a href="https://{{ site.author.substack }}.substack.com" target="_blank" aria-label="Substack">
-            <i class="si si-substack"></i>
             </a>
         {% endif %}
         <!-- {% if site.author.google_scholar %}
