@@ -188,11 +188,16 @@ footer {
 }
 
 .cv-link {
-  font-size: 0.85em;     /* adjust until it looks as big as the si icons */
-  font-weight: 700;
-  letter-spacing: 0.03em;
+  display: inline-block;
+  font-weight: 1000;
+  font-size: 0.55em;          /* adjust until the box is as tall as the icons */
+  line-height: 1;
+  letter-spacing: 0.02em;
+  padding: 0.35em 0.3em;
+  border: 0.15em solid currentColor;
+  border-radius: 0.2em;
+  color: inherit;
   text-decoration: none;
-  color: inherit;        /* matches the icons if they inherit colour */
   vertical-align: middle;
 }
 

@@ -12,7 +12,7 @@ title: Home
     <div class="contact-info">
       <p>{{ site.author.email }}</p>
       <div class="social-links">
-        {% if site.author.substack %}
+        {% if site.author.cv %}
             <a href="files/{{ site.author.cv }}.pdf" class="cv-link" aria-label="CV (PDF)">CV</a>
         {% endif %}
         {% if site.author.substack %}
