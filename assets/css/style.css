@@ -188,14 +188,17 @@ footer {
 }
 
 .cv-link {
-  display: inline-block;
-  font-weight: 1250;
-  font-size: 0.35em;          /* adjust until the box is as tall as the icons */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  font-size: 0.4em;          /* size of the letters */
+  height: 2.5em;             /* 2.5 × 0.4 = 1em, i.e. icon height */
+  padding: 0 0.3em;
+  border: 0.15em solid currentColor;
+  border-radius: 0.25em;
+  font-weight: 800;
   line-height: 1;
-  letter-spacing: 0.02em;
-  padding: 0.15em;
-  border: 0.1em solid currentColor;
-  border-radius: 0.2em;
   color: inherit;
   text-decoration: none;
   vertical-align: middle;

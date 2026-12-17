@@ -13,7 +13,7 @@ title: Home
       <p>{{ site.author.email }}</p>
       <div class="social-links">
         {% if site.author.cv %}
-            <a href="files/{{ site.author.cv }}.pdf" class="cv-link" aria-label="CV (PDF)">CV</a>
+            <a href="files/{{ site.author.cv }}.pdf" class="cv-link" aria-label="CV (PDF)"><b>CV</b></a>
         {% endif %}
         {% if site.author.substack %}
             <a href="https://{{ site.author.substack }}.substack.com" target="_blank" aria-label="Substack">
